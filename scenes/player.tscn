@@ -49,3 +49,12 @@ sprite_frames = SubResource("SpriteFrames_y4r1p")
 animation = &"walk"
 autoplay = "walk"
 frame_progress = 0.07727312
+
+[node name="FishingLine" type="Line2D" parent="."]
+points = PackedVector2Array(-2, 2, 10, 6)
+
+[node name="FishingText" type="Label" parent="."]
+offset_left = 60.0
+offset_top = -61.0
+offset_right = 189.0
+offset_bottom = -38.0
